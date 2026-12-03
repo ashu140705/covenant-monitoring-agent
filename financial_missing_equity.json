@@ -1,0 +1,11 @@
+{
+  "borrower": "Example Manufacturing Ltd.",
+  "quarter": "Q1 FY2026",
+  "ebitda": 90000,
+  "interest_expense": 30000,
+  "principal_repayment": 50000,
+  "total_debt": 400000,
+  
+  "current_assets": 180000,
+  "current_liabilities": 150000
+}

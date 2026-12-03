@@ -1,0 +1,11 @@
+MOCK SANCTION LETTER
+Borrower: Example Manufacturing Ltd.
+Quarter: Q1 FY2026
+
+Covenants:
+1. Minimum DSCR: 1.30
+2. Maximum Debt-to-Equity Ratio: 2.00
+3. Minimum Current Ratio: 1.20
+
+Cure clause: If a covenant is breached, the borrower must submit a cure plan within 30 days of notice.
+Penalty clause: Any applicable penalty must be confirmed against the executed loan agreement; do not assume a penalty amount.
