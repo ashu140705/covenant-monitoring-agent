@@ -34,3 +34,15 @@ Run the workflow tests with:
 ```bash
 python -m unittest test_workflow.py
 ```
+## Demo files
+
+Use these sample files to test the deployed app:
+
+- `sanction.txt` — sample sanction letter and covenant limits
+- `financial_compliant_test.json` — sample data with compliant covenants
+- `financial_breach_test.json` — sample data that triggers a DSCR breach
+- `financial_missing_equity.json` — sample data to test missing-field handling
+
+Download the files from this repository, then upload the sanction letter and one financial JSON file to the app and click **Review Covenants**.
+
+The sample data is fictional and for demonstration only.
